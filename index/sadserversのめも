@@ -1,0 +1,15 @@
+[SadServers] [Writeup] "問題タイトル名"
+タグ
+Linux, SadServers, トラブルシューティング
+
+
+※本記事は [SadServers](https://sadservers.com/) のシナリオ「問題タイトル名」の解答（Writeup）を含みます。自力で解きたい方はご注意ください。
+
+## 1. 問題の概要（Scenario）
+- **シナリオ名**：問題タイトル名
+- **難易度**：Easy / Medium / Hard
+- **状況・ゴール**：
+  - （例：`/var/log/syslog` に謎のプロセスが書き込み続けてディスクを圧迫しているため、原因プロセスを特定して停止する）
+
+## 2. 調査・切り分け手順（Investigation）
+### 現状の確認
